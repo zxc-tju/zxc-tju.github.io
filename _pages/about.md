@@ -34,6 +34,8 @@ I am open to any interest on my work or collaborative research topics (zhaoxc@to
 
 
 # 🔥 News
+- *2026.04* 🔥 &nbsp;Our CHI 2026 paper, "Adaptive Bounded-Rationality Modeling of Early-Stage Takeover in Shared-Control Driving", is now available. My mentee Xiyan Jiang will present this work at ACM CHI 2026, and I will also attend the conference onsite in Barcelona. [[paper]](https://dl.acm.org/doi/epdf/10.1145/3772318.3790701)[[conference]](https://chi2026.acm.org/home/)
+- *2026.03* 🔥 &nbsp;Our work, "CogDrive: Cognition-driven multimodal prediction-planning fusion for safe autonomy", has been published in _Communications in Transportation Research_. [[paper]](https://www.sciopen.com/article/10.26599/COMMTR.2026.9640016)[[pdf]](https://www.sciopen.com/local/article_pdf/10.26599/COMMTR.2026.9640016.pdf)
 - *2025.11* 🔥 &nbsp;I organized and hosted a workshop on "From Interface to Intelligence: HMI 2.0 for Socially Compliant Autonomous Vehicles" at IEEE ITSC 2025 in Australia. [[workshop site](https://sites.google.com/view/workshop-itsc-2025/%E9%A6%96%E9%A1%B5)]
 - *2025.07* 🔥 &nbsp;Our work, "InterHub: A Naturalistic Trajectory Dataset with Dense Interaction for Autonomous Driving", has been published in _Scientific Data_. [[paper]](https://www.nature.com/articles/s41597-025-05344-7)[[dataset]](https://figshare.com/articles/dataset/_b_InterHub_A_Naturalistic_Trajectory_Dataset_with_Dense_Interaction_for_Autonomous_Driving_b_/27899754)[[code]](https://github.com/zxc-tju/InterHub).
 - *2025.05* 🔥 &nbsp; I’ve defended my Ph.D. thesis on “Sociality-Aware Interactive Motion Planning for Autonomous Driving” at Tongji University. 
