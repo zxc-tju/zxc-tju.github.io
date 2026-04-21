@@ -58,6 +58,19 @@ I am open to any interest on my work or collaborative research topics (zhaoxc@to
 
 # 📝 Selected Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM CHI 2026</div><img src='images/CHI2026.png' alt="Adaptive bounded-rationality modeling framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Adaptive Bounded-Rationality Modeling of Early-Stage Takeover in Shared-Control Driving](https://dl.acm.org/doi/10.1145/3772318.3790701)
+
+[Jian Sun](https://tops.tongji.edu.cn/info/1031/1187.htm), Xiyan Jiang, **Xiaocong Zhao\***, Jie Wang, [Peng Hang](https://tops.tongji.edu.cn/info/1031/1383.htm), [Zirui Li](https://lzrbit.github.io/)
+
+- We present an interpretable driver model grounded in bounded rationality with online adaptation to predict early-stage takeover quality in shared-control driving.
+- In a vehicle-in-the-loop study, the adaptive model anticipated hazardous takeovers earlier than non-adaptive baselines and showed strong alignment with eye-tracking-based cognitive indicators.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Scientific Data 2025</div><img src='images/roadmap_Interhub.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
