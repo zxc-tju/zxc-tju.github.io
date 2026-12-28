@@ -22,7 +22,7 @@ I am currently a Postdoctoral Researcher at the College of Transportation Engine
 
 From Nov. 2022 to Oct. 2023, I was a visiting scholar at the Technical University of Dresden (TU Dresden), Germany, under the supervision of Prof. [Meng Wang](https://tu-dresden.de/bu/verkehr/vis/vpa/die-professur/head-of-chair).
 
-I have published 30 peer-reviewed papers (14 as first, co-first, or corresponding author) in top journals and conferences such as *IEEE T-ITS*, *AA&P*, *TR-C*, *Scientific Data*, *Engineering*, *IEEE TNNLS*, and *ACM CHI*, and hold 9 granted Chinese invention patents. In 2026, I was awarded an NSFC Young Scientists Fund grant and selected for the National Funded Postdoctoral Researchers Program (Grade C). I won the Champion of the 2022 CommonRoad Motion Planning Competition for Autonomous Vehicles and the Silver Medal at the 2023 International Exhibition of Inventions of Geneva. I was awarded the IEEE ITSS Initiative Project. Since 2024, I have served as a workshop organizer and host at the IEEE ITSC International Conference and as Secretary of the IEEE ITSS Shanghai Chapter.
+I have published 30 peer-reviewed papers (14 as first, co-first, or corresponding author) in top journals and conferences such as *IEEE T-ITS*, *AA&P*, *TR-C*, *Scientific Data*, *Engineering*, *IEEE TNNLS*, and *ACM CHI*, and hold 9 granted Chinese invention patents. In 2026, I was awarded an NSFC Young Scientists Fund grant and selected for the National Funded Postdoctoral Researchers Program. I won the Champion of the 2022 CommonRoad Motion Planning Competition for Autonomous Vehicles and the Silver Medal at the 2023 International Exhibition of Inventions of Geneva. I was awarded the IEEE ITSS Initiative Project. Since 2024, I have served as a workshop organizer and host at the IEEE ITSC International Conference and as Secretary of the IEEE ITSS Shanghai Chapter.
 
 > **Achievements Snapshot (Updated 2026-12-28 · 83 Vault Entries):** **30** formal publications (**24** journal, **6** conference; **14** first/co-first/corresponding author) · **7** public preprints · **9/9** granted invention patents · **3** research grants · **7** honors & awards · **15** academic services.
 
@@ -36,6 +36,9 @@ I am open to any interest on my work or collaborative research topics (zhaoxc@to
 
 
 # 🔥 News
+- *2026.12* 🔥 &nbsp;I co-initiated and hosted the CSAE Xingzhi College Youth Academic Frontier Forum on "Does Human-Like Driving Mean Safer? Human-Referenced Safety Objectives and Validation for Autonomous Driving". [[link](https://m.sae-china.org/meeting/meeting.php?id=1438)]
+- *2026.08* 🔥 &nbsp;Honored to receive the NSFC Young Scientists Fund grant (2027–2029) to lead research on prior-guided and interaction-reasoning collaborative emergency control for autonomous driving.
+- *2026.07* 🔥 &nbsp;Selected for the 2026 National Funded Postdoctoral Researchers Program by the China Postdoctoral Science Foundation.
 - *2026.04* 🔥 &nbsp;Our CHI 2026 paper, "Adaptive Bounded-Rationality Modeling of Early-Stage Takeover in Shared-Control Driving", is now available. My mentee Xiyan Jiang will present this work at ACM CHI 2026, and I will also attend the conference onsite in Barcelona. [[paper]](https://dl.acm.org/doi/epdf/10.1145/3772318.3790701)[[conference]](https://chi2026.acm.org/home/)
 - *2026.03* 🔥 &nbsp;Our work, "CogDrive: Cognition-driven multimodal prediction-planning fusion for safe autonomy", has been published in _Communications in Transportation Research_. [[paper]](https://www.sciopen.com/article/10.26599/COMMTR.2026.9640016)[[pdf]](https://www.sciopen.com/local/article_pdf/10.26599/COMMTR.2026.9640016.pdf)
 - *2025.11* 🔥 &nbsp;I organized and hosted a workshop on "From Interface to Intelligence: HMI 2.0 for Socially Compliant Autonomous Vehicles" at IEEE ITSC 2025 in Australia. [[workshop site](https://sites.google.com/view/workshop-itsc-2025/%E9%A6%96%E9%A1%B5)]
@@ -222,7 +225,7 @@ Donghao Zhou, Zian Ma, **Xiaocong Zhao**, Jian Sun
 
 
 # 🎖 Honors and Awards
-- 2026 National Funded Postdoctoral Researchers Program (Grade C), China Postdoctoral Science Foundation.
+- 2026 National Funded Postdoctoral Researchers Program, China Postdoctoral Science Foundation.
 - 2023 Silver Medal, International Exhibition of Inventions of Geneva.
 - 2022 Champion, CommonRoad Motion Planning Competition for Autonomous Vehicles.
 - 2022-2023 Graduate Student Fellowship of China Scholarship Council (CSC).
