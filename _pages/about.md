@@ -27,9 +27,12 @@ I have published 30 peer-reviewed papers (14 as first, co-first, or correspondin
 > **Achievements Snapshot (Updated 2026-12-28 · 83 Vault Entries):** **30** formal publications (**24** journal, **6** conference; **14** first/co-first/corresponding author) · **7** public preprints · **9/9** granted invention patents · **3** research grants · **7** honors & awards · **15** academic services.
 
 ## Research Interests
-- Interactive Motion Planning
-- Modeling Social Driving Behaviors
-- Human-Machine Interaction for Autonomous Driving
+My research focuses on **safe decision-making for autonomous driving under complex human-machine interactions**:
+
+- Human-Machine Interaction
+- Sociality-Aware Automation
+- Safe Interactive Decision-Making
+- Human-Referenced Safety Validation
 <br>
 
 I am open to any interest on my work or collaborative research topics (zhaoxc@tongji.edu.cn).
