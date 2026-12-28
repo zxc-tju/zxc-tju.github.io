@@ -1,0 +1,1833 @@
+[
+  {
+    "id": "P23",
+    "title": "Why Some Emergency Maneuvers Succeed: Interpretable Behavior Graphs from Expert Drivers to Automated Control",
+    "year": "2027",
+    "publication_date": "2027-02",
+    "venue": "Accident Analysis & Prevention",
+    "venue_short": "AA&P",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "共同一作",
+    "role_en": "Co-First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Yixin Zhu†, Xiaocong Zhao†, Yiru Liu, Haotian Shi, Zirui Li, Jian Sun*",
+    "authors_markdown": "Yixin Zhu†, **Xiaocong Zhao**†, Yiru Liu, Haotian Shi, Zirui Li, Jian Sun\\*",
+    "authors_list": [
+      {
+        "name": "Yixin Zhu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haotian Shi",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.1016/j.aap.2026.108798",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0001457526004070",
+    "citation_count": null,
+    "indexing": [
+      "SCI"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P21",
+    "title": "Chain-Like Cognitive Processes in Human-Machine Co-Driving: Uncovering Causal-Chain Mechanisms of Driver Takeover Failure",
+    "year": "2027",
+    "publication_date": "2027-01",
+    "venue": "Transportation Research Part C: Emerging Technologies",
+    "venue_short": "TR-C",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Jie Wang, Haotian Shi, Yujia Zhao, Xiaocong Zhao, Haoyang Liang, Peng Hang, Jian Sun",
+    "authors_markdown": "Jie Wang, Haotian Shi, Yujia Zhao, **Xiaocong Zhao**, Haoyang Liang, Peng Hang, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Jie Wang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haotian Shi",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yujia Zhao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haoyang Liang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.trc.2026.105972",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26004584",
+    "citation_count": 0,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P20",
+    "title": "Toward Driver Stage-wise Takeover Behavior in Autonomous Driving: A Cognitive Process Modeling Approach for Adaptive Takeover Requests Design",
+    "year": "2026",
+    "publication_date": "2026-12",
+    "venue": "Transportation Research Part C: Emerging Technologies",
+    "venue_short": "TR-C",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第三作者",
+    "role_en": "3rd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Jie Wang, Yujia Zhao, Xiaocong Zhao, Haotian Shi, Jian Sun",
+    "authors_markdown": "Jie Wang, Yujia Zhao, **Xiaocong Zhao**, Haotian Shi, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Jie Wang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yujia Zhao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haotian Shi",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.trc.2026.105930",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0968090X2600416X",
+    "citation_count": 0,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P32",
+    "title": "Intention-Misjudgment-Oriented Background-Traffic Generation for Autonomous Vehicle Testing",
+    "year": "2026",
+    "publication_date": "2026-11-06",
+    "venue": "Actuators",
+    "venue_short": "Actuators",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Peng Hang, Zihao Zhao, Yiru Liu, Jian Sun, Xiaocong Zhao*",
+    "authors_markdown": "Peng Hang, Zihao Zhao, Yiru Liu, Jian Sun, **Xiaocong Zhao**\\*",
+    "authors_list": [
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zihao Zhao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.3390/act15110590",
+    "url": "https://www.mdpi.com/2076-0825/15/11/590",
+    "citation_count": null,
+    "indexing": [
+      "SCI"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P28",
+    "title": "Physics-Informed Interaction Modeling for Warning Targeting in Multi-Risk Driving Scenarios",
+    "year": "2026",
+    "publication_date": "2026-10",
+    "venue": "Accident Analysis & Prevention",
+    "venue_short": "AA&P",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Jian Sun, Ruoxi Kong, Xiaocong Zhao*, Haoyang Liang, Xiyan Jiang, Yiru Liu",
+    "authors_markdown": "Jian Sun, Ruoxi Kong, **Xiaocong Zhao**\\*, Haoyang Liang, Xiyan Jiang, Yiru Liu",
+    "authors_list": [
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ruoxi Kong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Haoyang Liang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiyan Jiang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.aap.2026.108687",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0001457526002964",
+    "citation_count": null,
+    "indexing": [
+      "SCI"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P4",
+    "title": "CogDrive: Cognition-Driven Multimodal Prediction-Planning Fusion for Safe Autonomy",
+    "year": "2026",
+    "publication_date": "2026-06-30",
+    "venue": "Communications in Transportation Research",
+    "venue_short": "COMMTR",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Heye Huang, Yibin Yang, Mingfeng Fan, Haoran Wang, Xiaocong Zhao*, Jianqiang Wang",
+    "authors_markdown": "Heye Huang, Yibin Yang, Mingfeng Fan, Haoran Wang, **Xiaocong Zhao**\\*, Jianqiang Wang",
+    "authors_list": [
+      {
+        "name": "Heye Huang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yibin Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Mingfeng Fan",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haoran Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.26599/COMMTR.2026.9640016",
+    "url": "https://www.sciopen.com/article/10.26599/COMMTR.2026.9640016",
+    "citation_count": 2,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P19",
+    "title": "Escaping Stability-Plasticity Dilemma in Online Continual Learning for Motion Forecasting via Synergetic Memory Rehearsal",
+    "year": "2026",
+    "publication_date": "2026-06",
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "venue_short": "IEEE TNNLS",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Yunlong Lin, Chao Lu, Tongshuai Wu, Xiaocong Zhao, Guodong Du, Yanwei Sun, Zirui Li, Jianwei Gong",
+    "authors_markdown": "Yunlong Lin, Chao Lu, Tongshuai Wu, **Xiaocong Zhao**, Guodong Du, Yanwei Sun, Zirui Li, Jianwei Gong",
+    "authors_list": [
+      {
+        "name": "Yunlong Lin",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chao Lu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Tongshuai Wu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Guodong Du",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yanwei Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianwei Gong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/TNNLS.2026.3700190",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11559107/",
+    "citation_count": 0,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P16",
+    "title": "Toward Cooperative Driving in Mixed-Traffic: An Adaptive Potential Game-Based Approach with Field Test Verification",
+    "year": "2026",
+    "publication_date": "2026-05-12",
+    "venue": "Engineering",
+    "venue_short": "Engineering",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第二作者",
+    "role_en": "2nd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Shiyu Fang, Xiaocong Zhao, Xuekai Liu, Peng Hang, Jianqiang Wang, Yunpeng Wang, Jian Sun",
+    "authors_markdown": "Shiyu Fang, **Xiaocong Zhao**, Xuekai Liu, Peng Hang, Jianqiang Wang, Yunpeng Wang, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Shiyu Fang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xuekai Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yunpeng Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.eng.2026.03.022",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2095809926002572",
+    "citation_count": 0,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P17",
+    "title": "自动驾驶汽车驾驶人分阶段接管反应时间预测",
+    "year": "2026",
+    "publication_date": "2026-05-08",
+    "venue": "中国公路学报",
+    "venue_short": "中国公路学报",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "孙剑, 王洁, 蒋溪彦, 石皓天, 李子睿, 赵晓聪*",
+    "authors_markdown": "孙剑, 王洁, 蒋溪彦, 石皓天, 李子睿, **赵晓聪**\\*",
+    "authors_list": [
+      {
+        "name": "孙剑",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "王洁",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "蒋溪彦",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "石皓天",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "李子睿",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "",
+    "url": "",
+    "citation_count": null,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P18",
+    "title": "H2C: Hippocampal Circuit-Inspired Continual Learning for Lifelong Trajectory Prediction in Autonomous Driving",
+    "year": "2026",
+    "publication_date": "2026-04-14",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "venue_short": "IEEE T-ITS",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Yunlong Lin, Zirui Li, Guodong Du, Xiaocong Zhao, Cheng Gong, Xinwei Wang, Chao Lu, Jianwei Gong",
+    "authors_markdown": "Yunlong Lin, Zirui Li, Guodong Du, **Xiaocong Zhao**, Cheng Gong, Xinwei Wang, Chao Lu, Jianwei Gong",
+    "authors_list": [
+      {
+        "name": "Yunlong Lin",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Guodong Du",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Cheng Gong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xinwei Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chao Lu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianwei Gong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/TITS.2026.3679635",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11481451/",
+    "citation_count": 5,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P5",
+    "title": "Adaptive Bounded-Rationality Modeling of Early-Stage Takeover in Shared-Control Driving",
+    "year": "2026",
+    "publication_date": "2026-04-13",
+    "venue": "ACM CHI",
+    "venue_short": "ACM CHI",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Jian Sun, Xiyan Jiang, Xiaocong Zhao*, Jie Wang, Peng Hang, Zirui Li",
+    "authors_markdown": "Jian Sun, Xiyan Jiang, **Xiaocong Zhao**\\*, Jie Wang, Peng Hang, Zirui Li",
+    "authors_list": [
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiyan Jiang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Jie Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1145/3772318.3790701",
+    "url": "https://dl.acm.org/doi/abs/10.1145/3772318.3790701",
+    "citation_count": 1,
+    "indexing": [
+      "CCF-A"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": "images/CHI2026.png"
+  },
+  {
+    "id": "P25",
+    "title": "Every Scene All at Once: Exhaustive Multi-Agent Interaction Generation with Controlled Diffusion Model",
+    "year": "2025",
+    "publication_date": "2025-11-18",
+    "venue": "2025 IEEE Intelligent Transportation Systems Conference (ITSC)",
+    "venue_short": "IEEE ITSC",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "第二作者",
+    "role_en": "2nd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Xiyan Jiang, Xiaocong Zhao, Yiru Liu, Peng Hang, Jian Sun",
+    "authors_markdown": "Xiyan Jiang, **Xiaocong Zhao**, Yiru Liu, Peng Hang, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Xiyan Jiang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/ITSC60802.2025.11423125",
+    "url": "https://ieeexplore.ieee.org/document/11423125/",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P3",
+    "title": "A Naturalistic Trajectory Dataset with Dense Interaction for Autonomous Driving",
+    "year": "2025",
+    "publication_date": "2025-07-01",
+    "venue": "Scientific Data",
+    "venue_short": "Scientific Data",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Xiyan Jiang, Xiaocong Zhao*, Yiru Liu, Zirui Li, Peng Hang, Lu Xiong, Jian Sun",
+    "authors_markdown": "Xiyan Jiang, **Xiaocong Zhao**\\*, Yiru Liu, Zirui Li, Peng Hang, Lu Xiong, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Xiyan Jiang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lu Xiong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1038/s41597-025-05344-7",
+    "url": "https://www.nature.com/articles/s41597-025-05344-7",
+    "citation_count": 13,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": "images/roadmap_Interhub.png"
+  },
+  {
+    "id": "P24",
+    "title": "DDM-Lag: A Diffusion-Based Decision-Making Model for Autonomous Vehicles With Lagrangian Safety Enhancement",
+    "year": "2025",
+    "publication_date": "2024-11-13",
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "venue_short": "IEEE TAI",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第三作者",
+    "role_en": "3rd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Jiaqi Liu, Peng Hang, Xiaocong Zhao, Jianqiang Wang, Jian Sun",
+    "authors_markdown": "Jiaqi Liu, Peng Hang, **Xiaocong Zhao**, Jianqiang Wang, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Jiaqi Liu",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/TAI.2024.3497918",
+    "url": "https://ieeexplore.ieee.org/document/10752915/",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P9",
+    "title": "面向自动驾驶测试的交互场景策略建模与仿真",
+    "year": "2024",
+    "publication_date": "2024-11-22",
+    "venue": "汽车工程",
+    "venue_short": "汽车工程",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "孙剑, 张赫, 赵晓聪*, 刘懿如, 田野",
+    "authors_markdown": "孙剑, 张赫, **赵晓聪**\\*, 刘懿如, 田野",
+    "authors_list": [
+      {
+        "name": "孙剑",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "张赫",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "刘懿如",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "田野",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.11.003",
+    "url": "https://doi.org/10.19562/j.chinasae.qcgc.2024.11.003",
+    "citation_count": 6,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P11",
+    "title": "Sociality probe: Game-theoretic inverse reinforcement learning for modeling and quantifying social patterns in driving interaction",
+    "year": "2024",
+    "publication_date": "2024-09-25",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "venue_short": "IEEE T-ITS",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第二作者",
+    "role_en": "2nd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Yiru Liu, Xiaocong Zhao, Ye Tian, Jian Sun",
+    "authors_markdown": "Yiru Liu, **Xiaocong Zhao**, Ye Tian, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ye Tian",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/TITS.2024.3461162",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10693867/",
+    "citation_count": 15,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": "images/sociality_probe.png"
+  },
+  {
+    "id": "P10",
+    "title": "Towards Interactive Autonomous Vehicle Testing: Vehicle-Under-Test-Centered Traffic Simulation",
+    "year": "2024",
+    "publication_date": "2024-09-24",
+    "venue": "IEEE Intelligent Transportation Systems Conference (ITSC)",
+    "venue_short": "IEEE ITSC",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "通讯",
+    "role_en": "Corresponding Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Yiru Liu, Xiaocong Zhao*, Jian Sun",
+    "authors_markdown": "Yiru Liu, **Xiaocong Zhao**\\*, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Yiru Liu",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/ITSC58415.2024.10920277",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10920277/",
+    "citation_count": 3,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": "images/ITSC2024.png"
+  },
+  {
+    "id": "P26",
+    "title": "自动驾驶测试公共服务平台构建技术及应用",
+    "year": "2024",
+    "publication_date": "2024-09-05",
+    "venue": "中国公路学报",
+    "venue_short": "中国公路学报",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第五作者",
+    "role_en": "5th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "孙剑, 黄䶮, 田野, 余荣杰, 赵晓聪",
+    "authors_markdown": "孙剑, 黄䶮, 田野, 余荣杰, **赵晓聪**",
+    "authors_list": [
+      {
+        "name": "孙剑",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "黄䶮",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "田野",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "余荣杰",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.19721/j.cnki.1001-7372.2024.08.021",
+    "url": "https://zgglxb.chd.edu.cn/CN/10.19721/j.cnki.1001-7372.2024.08.021",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P27",
+    "title": "基于自然驾驶数据的交互轨迹基元表征与提取",
+    "year": "2024",
+    "publication_date": "2024-08-25",
+    "venue": "汽车工程",
+    "venue_short": "汽车工程",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第五作者",
+    "role_en": "5th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "李子睿, 王浩闻, 龚建伟, 吕超, 赵晓聪, 王猛",
+    "authors_markdown": "李子睿, 王浩闻, 龚建伟, 吕超, **赵晓聪**, 王猛",
+    "authors_list": [
+      {
+        "name": "李子睿",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "王浩闻",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "龚建伟",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "吕超",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "王猛",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.08.005",
+    "url": "https://www.qichegongcheng.com/CN/Y2024/V46/I8/1382",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P1",
+    "title": "Measuring Sociality in Driving Interaction",
+    "year": "2024",
+    "publication_date": "2024-04-15",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "venue_short": "IEEE T-ITS",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "一作",
+    "role_en": "First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Xiaocong Zhao, Jian Sun, Meng Wang",
+    "authors_markdown": "**Xiaocong Zhao**, Jian Sun, Meng Wang",
+    "authors_list": [
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Meng Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/TITS.2024.3383867",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10499856/",
+    "citation_count": 15,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": "images/tits2024-hd.png"
+  },
+  {
+    "id": "P7",
+    "title": "社会性驾驶交互关键效用析取与应用",
+    "year": "2024",
+    "publication_date": "2024-02-25",
+    "venue": "汽车工程",
+    "venue_short": "汽车工程",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "一作",
+    "role_en": "First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "赵晓聪, 房世玉, 李子睿, 孙剑*",
+    "authors_markdown": "**赵晓聪**, 房世玉, 李子睿, 孙剑\\*",
+    "authors_list": [
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "房世玉",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "李子睿",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "孙剑",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.19562/j.chinasae.qcgc.2024.02.005",
+    "url": "https://doi.org/10.19562/j.chinasae.qcgc.2024.02.005",
+    "citation_count": 3,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P8",
+    "title": "Towards Active Motion Planning in Interactive Driving Scenarios: A Generic Utility Term of Interaction Activeness",
+    "year": "2023",
+    "publication_date": "2023-06-04",
+    "venue": "IEEE Intelligent Vehicles Symposium (IV)",
+    "venue_short": "IEEE IV",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "一作",
+    "role_en": "First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Xiaocong Zhao, Meng Wang, Shiyu Fang, Jian Sun",
+    "authors_markdown": "**Xiaocong Zhao**, Meng Wang, Shiyu Fang, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Meng Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Shiyu Fang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/IV55152.2023.10186564",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10186564/",
+    "citation_count": 2,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": "images/IV2023.png"
+  },
+  {
+    "id": "P12",
+    "title": "Reasoning Graph: A Situation-aware framework for cooperating unprotected turns under mixed connected and autonomous traffic environments",
+    "year": "2022",
+    "publication_date": "2022-10",
+    "venue": "Transportation Research Part C: Emerging Technologies",
+    "venue_short": "TR-C",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第三作者",
+    "role_en": "3rd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Donghao Zhou, Zian Ma, Xiaocong Zhao, Jian Sun",
+    "authors_markdown": "Donghao Zhou, Zian Ma, **Xiaocong Zhao**, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Donghao Zhou",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zian Ma",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.trc.2022.103815",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0968090X2200239X",
+    "citation_count": 19,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": "images/reasoning_graph.png"
+  },
+  {
+    "id": "P38",
+    "title": "Performance analysis of thermoelectric generation system with controlled heat distribution",
+    "year": "2021",
+    "publication_date": "2021-10",
+    "venue": "Energy Conversion and Management",
+    "venue_short": "Energy Conversion and Management",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第三作者",
+    "role_en": "3rd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Xue-Qing Dong, Ren He*, Xiao-cong Zhao",
+    "authors_markdown": "Xue-Qing Dong, Ren He\\*, **Xiao-cong Zhao**",
+    "authors_list": [
+      {
+        "name": "Xue-Qing Dong",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ren He",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      },
+      {
+        "name": "Xiao-cong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.enconman.2021.114597",
+    "url": "https://doi.org/10.1016/j.enconman.2021.114597",
+    "citation_count": null,
+    "indexing": [
+      "SCI"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P6",
+    "title": "Yield or Rush? Social-Preference-Aware Driving Interaction Modeling Using Game-Theoretic Framework",
+    "year": "2021",
+    "publication_date": "2021-09-19",
+    "venue": "IEEE Intelligent Transportation Systems Conference (ITSC)",
+    "venue_short": "IEEE ITSC",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "一作",
+    "role_en": "First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Xiaocong Zhao, Ye Tian, Jian Sun",
+    "authors_markdown": "**Xiaocong Zhao**, Ye Tian, Jian Sun",
+    "authors_list": [
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ye Tian",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/ITSC48978.2021.9564702",
+    "url": "https://ieeexplore.ieee.org/abstract/document/9564702/",
+    "citation_count": 35,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": "images/ITSC2021.png"
+  },
+  {
+    "id": "P14",
+    "title": "基于驾驶人风险响应机制的人机共驾模型",
+    "year": "2021",
+    "publication_date": "2021",
+    "venue": "吉林大学学报（工学版）",
+    "venue_short": "吉林大学学报（工学版）",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第二作者",
+    "role_en": "2nd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "何仁, 赵晓聪, 杨奕彬, 王建强",
+    "authors_markdown": "何仁, **赵晓聪**, 杨奕彬, 王建强",
+    "authors_list": [
+      {
+        "name": "何仁",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "杨奕彬",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "王建强",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "",
+    "url": "",
+    "citation_count": 77,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P39",
+    "title": "Safety-field based motion planning for proactive autonomous driving in dynamic environment",
+    "year": "2020",
+    "publication_date": "2020-12",
+    "venue": "2020 4th CAA International Conference on Vehicular Control and Intelligence (CVCI)",
+    "venue_short": "2020 4th CAA International Conference on Vehicular Control and Intelligence (CVCI)",
+    "paper_kind": "conference",
+    "status": "published",
+    "role": "第三作者",
+    "role_en": "3rd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Mingyang Cui, Haoran Wu, Xiaocong Zhao, Qing Xu, Jianqiang Wang",
+    "authors_markdown": "Mingyang Cui, Haoran Wu, **Xiaocong Zhao**, Qing Xu, Jianqiang Wang",
+    "authors_list": [
+      {
+        "name": "Mingyang Cui",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haoran Wu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Qing Xu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1109/CVCI51460.2020.9338502",
+    "url": "https://doi.org/10.1109/CVCI51460.2020.9338502",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P2",
+    "title": "How Do Drivers Respond to Driving Risk during Car-Following? Risk-Response Driver Model and Its Application in Human-Like Longitudinal Control",
+    "year": "2020",
+    "publication_date": "2020-10-03",
+    "venue": "Accident Analysis & Prevention",
+    "venue_short": "AA&P",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "一作",
+    "role_en": "First Author",
+    "is_lead_or_corresponding": true,
+    "authors": "Xiaocong Zhao, Ren He, Jianqiang Wang",
+    "authors_markdown": "**Xiaocong Zhao**, Ren He, Jianqiang Wang",
+    "authors_list": [
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ren He",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1016/j.aap.2020.105783",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0001457520316031",
+    "citation_count": 58,
+    "indexing": [
+      "SSCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": "images/AAP2020.png"
+  },
+  {
+    "id": "P13",
+    "title": "人-车-路交互下的驾驶人风险响应度建模",
+    "year": "2020",
+    "publication_date": "2020-09-20",
+    "venue": "中国公路学报",
+    "venue_short": "中国公路学报",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第二作者",
+    "role_en": "2nd Author",
+    "is_lead_or_corresponding": false,
+    "authors": "何仁, 赵晓聪, 王建强",
+    "authors_markdown": "何仁, **赵晓聪**, 王建强",
+    "authors_list": [
+      {
+        "name": "何仁",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "赵晓聪",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "王建强",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.19721/j.cnki.1001-7372.2020.09.023",
+    "url": "https://doi.org/10.19721/j.cnki.1001-7372.2020.09.023",
+    "citation_count": null,
+    "indexing": [
+      "EI"
+    ],
+    "sci_journal": false,
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "P15",
+    "title": "Behavioral Decision-Making Model of the Intelligent Vehicle Based on Driving Risk Assessment",
+    "year": "2019",
+    "publication_date": "2019-10-15",
+    "venue": "Computer-Aided Civil and Infrastructure Engineering",
+    "venue_short": "CACAIE",
+    "paper_kind": "journal",
+    "status": "published",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Xunjia Zheng, Heye Huang, Jianqiang Wang, Xiaocong Zhao, Qing Xu",
+    "authors_markdown": "Xunjia Zheng, Heye Huang, Jianqiang Wang, **Xiaocong Zhao**, Qing Xu",
+    "authors_list": [
+      {
+        "name": "Xunjia Zheng",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Heye Huang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianqiang Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Qing Xu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.1111/mice.12507",
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/mice.12507",
+    "citation_count": 84,
+    "indexing": [
+      "SCI",
+      "Q1"
+    ],
+    "sci_journal": true,
+    "summary": "",
+    "image": ""
+  }
+]

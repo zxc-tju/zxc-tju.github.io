@@ -1,0 +1,597 @@
+[
+  {
+    "id": "P37",
+    "title": "CURB: A Continual Learning Benchmark for Vehicle Motion Forecasting in Urban Scenarios",
+    "year": "2026",
+    "publication_date": "2026-12-21",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第六作者",
+    "role_en": "6th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Zirui Li†, Yunlong Lin†, Lei Wei, Shuo Yang, Haohan Yang, Xiaocong Zhao, Heye Huang, Chao Lu, Jianwei Gong, Chen Lv*",
+    "authors_markdown": "Zirui Li†, Yunlong Lin†, Lei Wei, Shuo Yang, Haohan Yang, **Xiaocong Zhao**, Heye Huang, Chao Lu, Jianwei Gong, Chen Lv\\*",
+    "authors_list": [
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yunlong Lin",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lei Wei",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Shuo Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haohan Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Heye Huang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chao Lu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianwei Gong",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chen Lv",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.48550/arXiv.2612.34413",
+    "url": "https://arxiv.org/abs/2612.34413",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": false,
+    "summary": ""
+  },
+  {
+    "id": "P36",
+    "title": "Leveraging Lifelong Learning for Automated Vehicles with Biological Intelligence: Paradigm and Validation in Motion Forecasting",
+    "year": "2026",
+    "publication_date": "2026-12-15",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Zirui Li, Yunlong Lin, Haohan Yang, Xiaocong Zhao, Lei Yang, Chen Lv*",
+    "authors_markdown": "Zirui Li, Yunlong Lin, Haohan Yang, **Xiaocong Zhao**, Lei Yang, Chen Lv\\*",
+    "authors_list": [
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yunlong Lin",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haohan Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lei Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chen Lv",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.48550/arXiv.2612.24736",
+    "url": "https://arxiv.org/abs/2612.24736",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  },
+  {
+    "id": "P35",
+    "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
+    "year": "2026",
+    "publication_date": "2026-12-15",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第五作者",
+    "role_en": "5th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Yuanbiao Cao†, Siying Li†, Yujia Zhao, Tong Nie, Xiaocong Zhao, Jie Sun, Peng Hang, Jian Sun, Haotian Shi*",
+    "authors_markdown": "Yuanbiao Cao†, Siying Li†, Yujia Zhao, Tong Nie, **Xiaocong Zhao**, Jie Sun, Peng Hang, Jian Sun, Haotian Shi\\*",
+    "authors_list": [
+      {
+        "name": "Yuanbiao Cao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Siying Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": true,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yujia Zhao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Tong Nie",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jie Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haotian Shi",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.48550/arXiv.2612.24753",
+    "url": "https://arxiv.org/abs/2612.24753",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  },
+  {
+    "id": "P30",
+    "title": "World Models Across the Embodied Loop: A Survey from Agent-Centric Prediction to Environment-Enhanced Adaptation",
+    "year": "2026",
+    "publication_date": "2026-12-11",
+    "venue": "Preprints.org",
+    "venue_short": "Preprints.org",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第七作者",
+    "role_en": "7th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Zirui Li, Boyu Ma, Haochen Liu, Zhehao Jin, Zhidong Wang, Lei Yang, Xiaocong Zhao, Zitong Shan, Jingsong Liang, Lan Yu, Xuesong Tian, Guang Chen, Yang Guan, Shengbo Eben Li, Chenguang Yang, Jianfei Yang, Ziwei Liu, Chen Lv*",
+    "authors_markdown": "Zirui Li, Boyu Ma, Haochen Liu, Zhehao Jin, Zhidong Wang, Lei Yang, **Xiaocong Zhao**, Zitong Shan, Jingsong Liang, Lan Yu, Xuesong Tian, Guang Chen, Yang Guan, Shengbo Eben Li, Chenguang Yang, Jianfei Yang, Ziwei Liu, Chen Lv\\*",
+    "authors_list": [
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Boyu Ma",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haochen Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zhehao Jin",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zhidong Wang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lei Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Zitong Shan",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jingsong Liang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lan Yu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xuesong Tian",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Guang Chen",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yang Guan",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Shengbo Eben Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chenguang Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jianfei Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Ziwei Liu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chen Lv",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.20944/preprints202612.1077.v2",
+    "url": "https://www.preprints.org/manuscript/202612.1077/v2",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  },
+  {
+    "id": "P33",
+    "title": "XMind: Thinking Twice via Cross-Memory Reasoning for LLM-Based Autonomous Driving",
+    "year": "2026",
+    "publication_date": "2026-11-24",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Zuyi Guo, Xianjie Dai, Lei Yang, Xiaocong Zhao, Jingguang Li, Kitae Jang, Heye Huang*",
+    "authors_markdown": "Zuyi Guo, Xianjie Dai, Lei Yang, **Xiaocong Zhao**, Jingguang Li, Kitae Jang, Heye Huang\\*",
+    "authors_list": [
+      {
+        "name": "Zuyi Guo",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xianjie Dai",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Lei Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jingguang Li",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Kitae Jang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Heye Huang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.48550/arXiv.2611.32209",
+    "url": "https://arxiv.org/abs/2611.32209",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  },
+  {
+    "id": "P34",
+    "title": "CoopDistill: Equilibrium-Guided Multi-Agent Policy Distillation for Cooperative Driving",
+    "year": "2026",
+    "publication_date": "2026-11-16",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第五作者",
+    "role_en": "5th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Shiyu Fang, Sheng Zhao, Jiarui Zhang, Chengkai Xu, Xiaocong Zhao, Peng Hang, Jian Sun*",
+    "authors_markdown": "Shiyu Fang, Sheng Zhao, Jiarui Zhang, Chengkai Xu, **Xiaocong Zhao**, Peng Hang, Jian Sun\\*",
+    "authors_list": [
+      {
+        "name": "Shiyu Fang",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Sheng Zhao",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jiarui Zhang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chengkai Xu",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Peng Hang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Jian Sun",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": true
+      }
+    ],
+    "doi": "10.48550/arXiv.2611.21069",
+    "url": "https://arxiv.org/abs/2611.21069",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  },
+  {
+    "id": "P31",
+    "title": "What Is the Influence of Task Order in Continual Learning? An Empirical Study and Order-Aware Evaluation for Motion Forecasting",
+    "year": "2026",
+    "publication_date": "2026-11-03",
+    "venue": "arXiv",
+    "venue_short": "arXiv",
+    "paper_kind": "preprint",
+    "status": "preprint",
+    "role": "第四作者",
+    "role_en": "4th Author",
+    "is_lead_or_corresponding": false,
+    "authors": "Zirui Li, Yunlong Lin, Haohan Yang, Xiaocong Zhao, Chen Lv",
+    "authors_markdown": "Zirui Li, Yunlong Lin, Haohan Yang, **Xiaocong Zhao**, Chen Lv",
+    "authors_list": [
+      {
+        "name": "Zirui Li",
+        "is_owner": false,
+        "is_first": true,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Yunlong Lin",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Haohan Yang",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Xiaocong Zhao",
+        "is_owner": true,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      },
+      {
+        "name": "Chen Lv",
+        "is_owner": false,
+        "is_first": false,
+        "is_co_first": false,
+        "is_corresponding": false
+      }
+    ],
+    "doi": "10.48550/arXiv.2611.04309",
+    "url": "https://arxiv.org/abs/2611.04309",
+    "citation_count": null,
+    "indexing": [],
+    "sci_journal": null,
+    "summary": ""
+  }
+]

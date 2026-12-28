@@ -1,0 +1,167 @@
+[
+  {
+    "id": "SV15",
+    "title": "类人驾驶是否意味着更安全？——以人为参照的自动驾驶安全目标与验证",
+    "year": "2026",
+    "status": "completed",
+    "role": "共同发起人、主持人",
+    "organization": "中国汽车工程学会",
+    "category": "other",
+    "url": "https://m.sae-china.org/meeting/meeting.php?id=1438",
+    "summary": ""
+  },
+  {
+    "id": "SV13",
+    "title": "2026 IEEE ITSC Workshop: Advances in Designing and Evaluating AI-empowered Human-Automated Vehicle Interaction",
+    "year": "2026",
+    "status": "completed",
+    "role": "联合组织者、现场共同主持人",
+    "organization": "2026 IEEE International Conference on Intelligent Transportation Systems",
+    "category": "conference_organization",
+    "url": "https://events.infovaya.com/event?actionMenu=sessions&id=179",
+    "summary": ""
+  },
+  {
+    "id": "SV14",
+    "title": "IEEE Intelligent Transportation Systems Society Shanghai Chapter",
+    "year": "2026",
+    "status": "active",
+    "role": "秘书",
+    "organization": "IEEE Intelligent Transportation Systems Society",
+    "category": "other",
+    "url": "https://ieee-itss.org/chapters-committees/shanghai-chapter/",
+    "summary": ""
+  },
+  {
+    "id": "SV12",
+    "title": "IEEE ITSS Shared and Cooperative Control in Automated Driving Technical Working Group",
+    "year": "2025",
+    "status": "active",
+    "role": "Leader",
+    "organization": "IEEE ITSS Shared and Cooperative Control in Automated Driving Technical Working Group",
+    "category": "membership_or_leadership",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV11",
+    "title": "IEEE Intelligent Transportation Systems Society Member",
+    "year": "2025",
+    "status": "active",
+    "role": "会员",
+    "organization": "IEEE Intelligent Transportation Systems Society",
+    "category": "membership_or_leadership",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV10",
+    "title": "IEEE Member",
+    "year": "2025",
+    "status": "active",
+    "role": "会员",
+    "organization": "IEEE",
+    "category": "membership_or_leadership",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV9",
+    "title": "Reviewer - Automotive Innovation",
+    "year": "2025",
+    "status": "active",
+    "role": "审稿人",
+    "organization": "Automotive Innovation",
+    "category": "reviewer",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV8",
+    "title": "Reviewer - IET Intelligent Transport Systems",
+    "year": "2025",
+    "status": "active",
+    "role": "审稿人",
+    "organization": "IET Intelligent Transport Systems",
+    "category": "reviewer",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV7",
+    "title": "Reviewer - Computer-Aided Civil and Infrastructure Engineering",
+    "year": "2025",
+    "status": "active",
+    "role": "审稿人",
+    "organization": "Computer-Aided Civil and Infrastructure Engineering",
+    "category": "reviewer",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV6",
+    "title": "Reviewer - Transportation Research Part C",
+    "year": "2025",
+    "status": "active",
+    "role": "审稿人",
+    "organization": "Transportation Research Part C",
+    "category": "reviewer",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV5",
+    "title": "Reviewer - IEEE Transactions on Intelligent Transportation Systems",
+    "year": "2025",
+    "status": "active",
+    "role": "审稿人",
+    "organization": "IEEE Transactions on Intelligent Transportation Systems",
+    "category": "reviewer",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV4",
+    "title": "Guest Editor, Actuators Special Issue on Embodied Intelligence and Actuator Co-Design for Autonomous Vehicles",
+    "year": "2025",
+    "status": "active",
+    "role": "Guest Editor",
+    "organization": "Actuators",
+    "category": "editorial",
+    "url": "https://www.mdpi.com/journal/actuators/special_issues/T939XW3VKH",
+    "summary": ""
+  },
+  {
+    "id": "SV2",
+    "title": "2025 IEEE ITSC Workshop: From Interface to Intelligence: HMI 2.0 for Socially Compliant Autonomous Vehicles",
+    "year": "2025",
+    "status": "completed",
+    "role": "组织者、现场共同主持人、闭幕发言人",
+    "organization": "2025 IEEE International Conference on Intelligent Transportation Systems",
+    "category": "conference_organization",
+    "url": "https://sites.google.com/view/workshop-itsc-2025",
+    "summary": ""
+  },
+  {
+    "id": "SV1",
+    "title": "2025 Youth Academic Frontier Forum on Human-Centered Transportation System",
+    "year": "2025",
+    "status": "completed",
+    "role": "主席",
+    "organization": "Youth Academic Frontier Forum on Human-Centered Transportation System",
+    "category": "conference_organization",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "SV3",
+    "title": "2024 IEEE ITSC Workshop: Advanced Modeling, Evaluation, and Simulation of Interactions in Mixed Traffic Comprising Pedestrians, Automated Vehicles, and Human-driven Vehicles",
+    "year": "2024",
+    "status": "completed",
+    "role": "组织者",
+    "organization": "2024 IEEE International Conference on Intelligent Transportation Systems",
+    "category": "conference_organization",
+    "url": "https://sites.google.com/view/workshop-itsc--2024/%E9%A6%96%E9%A1%B5",
+    "summary": ""
+  }
+]

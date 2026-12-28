@@ -1,0 +1,72 @@
+[
+  {
+    "id": "AW7",
+    "title": "2026年度国家资助博士后研究人员计划C档资助",
+    "year": "2026",
+    "organization": "中国博士后科学基金会",
+    "level": "国家级",
+    "subtype": "博士后资助",
+    "role": "获资助者",
+    "summary": ""
+  },
+  {
+    "id": "AW1",
+    "title": "International Exhibition of Inventions of Geneva 银奖",
+    "year": "2023",
+    "organization": "International Exhibition of Inventions of Geneva",
+    "level": "国际级",
+    "subtype": "",
+    "role": "获奖者",
+    "summary": ""
+  },
+  {
+    "id": "AW3",
+    "title": "China Scholarship Council Fellowship",
+    "year": "2022-2023",
+    "organization": "China Scholarship Council",
+    "level": "国家级",
+    "subtype": "",
+    "role": "获资助者",
+    "summary": ""
+  },
+  {
+    "id": "AW2",
+    "title": "CommonRoad 自动驾驶运动规划算法竞赛全球冠军",
+    "year": "2022",
+    "organization": "CommonRoad Challenge",
+    "level": "国际级",
+    "subtype": "",
+    "role": "队长",
+    "summary": ""
+  },
+  {
+    "id": "AW4",
+    "title": "同济大学优秀研究生奖学金",
+    "year": "2021",
+    "organization": "同济大学",
+    "level": "校级",
+    "subtype": "",
+    "role": "获奖者",
+    "summary": ""
+  },
+  {
+    "id": "AW6",
+    "title": "国家奖学金",
+    "year": "2015、2018、2019",
+    "organization": "中华人民共和国教育部",
+    "level": "国家级",
+    "subtype": "",
+    "role": "获奖者",
+    "summary": ""
+  },
+  {
+    "id": "AW5",
+    "title": "中日韩创新工程竞赛特等奖",
+    "year": "2017",
+    "organization": "中日韩创新工程竞赛",
+    "level": "国际级",
+    "subtype": "",
+    "role": "获奖者",
+    "summary": ""
+  }
+]

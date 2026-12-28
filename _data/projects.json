@@ -1,0 +1,47 @@
+[
+  {
+    "id": "GR3",
+    "title": "先验引导与交互推理协同的自动驾驶紧急控车方法研究",
+    "year": "2026",
+    "start_date": "2027-01",
+    "end_date": "2029-12",
+    "status": "active",
+    "status_en": "Active",
+    "organization": "国家自然科学基金委员会",
+    "level": "国家级",
+    "subtype": "青年科学基金项目（C类）",
+    "project_number": "52602743",
+    "role": "项目负责人",
+    "summary": ""
+  },
+  {
+    "id": "GR1",
+    "title": "Evidence-Based Communication Channel for Autonomous Driving Technology in the IEEE ITS Community",
+    "year": "2024",
+    "start_date": "",
+    "end_date": "",
+    "status": "completed",
+    "status_en": "Completed",
+    "organization": "IEEE Intelligent Transportation Systems Society New Initiatives Program",
+    "level": "国际学会项目",
+    "subtype": "New Initiatives Program",
+    "project_number": "",
+    "role": "项目负责人",
+    "summary": ""
+  },
+  {
+    "id": "GR2",
+    "title": "人机共驾中基于驾驶员风险感知的控制权柔性切换",
+    "year": "2020",
+    "start_date": "",
+    "end_date": "",
+    "status": "completed",
+    "status_en": "Completed",
+    "organization": "江苏省研究生科研与实践创新计划",
+    "level": "省级",
+    "subtype": "研究生科研与实践创新计划",
+    "project_number": "",
+    "role": "排名第一",
+    "summary": ""
+  }
+]

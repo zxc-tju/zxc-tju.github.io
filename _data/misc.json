@@ -1,0 +1,24 @@
+[
+  {
+    "id": "DS2",
+    "title": "OnSite 自动驾驶在线公共服务平台",
+    "year": "2025",
+    "status": "active",
+    "role": "团队核心参与",
+    "subtype": "platform",
+    "organization": "自动驾驶在线公共服务平台",
+    "url": "",
+    "summary": ""
+  },
+  {
+    "id": "DS1",
+    "title": "InterHub 自然驾驶强交互轨迹数据集",
+    "year": "2025",
+    "status": "published",
+    "role": "牵头构建",
+    "subtype": "dataset",
+    "organization": "开源数据集",
+    "url": "",
+    "summary": ""
+  }
+]
